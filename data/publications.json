@@ -1,5 +1,54 @@
 {
   "source": "ORCID public works",
   "orcid": "0009-0007-9782-7483",
-  "publications": []
+  "publications": [
+    {
+      "title": "Metabolic profiling and genetic tool development in the mucosal bacterium Selenomonas sputigena",
+      "year": "2025",
+      "journal": "Genes and Genomics",
+      "doi": "10.1007/s13258-025-01668-1",
+      "url": "https://doi.org/10.1007/s13258-025-01668-1",
+      "type": "journal-article"
+    },
+    {
+      "title": "Development of the First Shuttle Vector System and Optimization of Transformation in Selenomonas sputigena",
+      "year": "2025",
+      "journal": "Journal of Microbiology and Biotechnology",
+      "doi": "10.4014/jmb.2501.01011",
+      "url": "https://doi.org/10.4014/jmb.2501.01011",
+      "type": "journal-article"
+    },
+    {
+      "title": "In vivo Characterization of the Inducible Promoter System of 3-hydroxypropionic Dehydrogenase in Pseudomonas denitrificans",
+      "year": "2021",
+      "journal": "Biotechnology and Bioprocess Engineering",
+      "doi": "10.1007/s12257-020-0291-3",
+      "url": "https://doi.org/10.1007/s12257-020-0291-3",
+      "type": "journal-article"
+    },
+    {
+      "title": "Development of Pseudomonas asiatica as a host for the production of 3-hydroxypropionic acid from glycerol",
+      "year": "2021",
+      "journal": "Bioresource Technology",
+      "doi": "10.1016/j.biortech.2021.124867",
+      "url": "https://doi.org/10.1016/j.biortech.2021.124867",
+      "type": "journal-article"
+    },
+    {
+      "title": "Elucidation of 3-hydroxypropionic acid-inducible gene expression system of <i>Pseudomonas denitrificans</i>",
+      "year": "2016",
+      "journal": "New Biotechnology",
+      "doi": "10.1016/J.NBT.2016.06.1039",
+      "url": "https://doi.org/10.1016/J.NBT.2016.06.1039",
+      "type": "journal-article"
+    },
+    {
+      "title": "Inducible gene expression system by 3-hydroxypropionic acid",
+      "year": "2015",
+      "journal": "Biotechnology for Biofuels",
+      "doi": "10.1186/s13068-015-0353-5",
+      "url": "https://doi.org/10.1186/s13068-015-0353-5",
+      "type": "journal-article"
+    }
+  ]
 }
