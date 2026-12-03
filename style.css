@@ -10,3 +10,7 @@
 .project-gallery{display:grid;gap:2rem;margin-top:2rem}.project{border:1px solid #dce4e5;border-radius:18px;padding:clamp(1.1rem,3vw,2.2rem);background:#fff}.project-header{max-width:850px}.project-header h3{font-size:clamp(1.4rem,2.2vw,2rem);margin:.8rem 0}.project-header p{line-height:1.7}.project-header a{color:#346d75;font-weight:700}.project figure{margin:1.4rem 0 0}.project figure img{width:100%;height:auto;display:block;border-radius:12px}.project figcaption{font-size:.85rem;color:#62717a;margin-top:.65rem;line-height:1.5}.compact-project{background:#f5f9f9}.feature-graphic img{width:100%;height:auto;object-fit:contain}
 
 .quick-links{display:flex;flex-wrap:wrap;gap:10px 18px}.actions{flex-wrap:wrap}.contact-extra{margin-top:22px;line-height:2}.contact-extra a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+
+/* ORCID synchronization: do not override hidden lists with display rules */
+#orcid-papers[hidden], #curated-papers[hidden], #orcid-source-note[hidden] { display:none !important; }
+.orcid-source-note { font-size:.85rem; color:#62717a; margin-top:1.25rem; }
